@@ -1,295 +1,81 @@
 {
- "since": "2026-12-03",
- "until": "2026-12-09",
+ "since": "2026-12-04",
+ "until": "2026-12-10",
  "accounts": {
   "1553717018693747": {
    "name": "삼진어묵 온라인팀",
    "type": "own",
-   "rows": 67,
+   "rows": 58,
    "campaign_level": {
     "actions": {
-     "link_click": 18,
-     "offsite_content_view_add_20_s_calls": 26,
-     "landing_page_view": 20,
-     "omni_landing_page_view": 20,
-     "post_engagement": 21,
-     "page_engagement": 21,
-     "onsite_web_view_content": 26,
-     "onsite_web_app_view_content": 26,
-     "view_content": 26,
-     "offsite_content_view_add_meta_leads": 26,
-     "omni_view_content": 26,
-     "offsite_conversion.fb_pixel_view_content": 26,
-     "web_in_store_purchase": 8,
-     "omni_search": 10,
-     "omni_purchase": 8,
-     "offsite_search_add_meta_leads": 10,
-     "offsite_search_add_20_s_calls": 10,
-     "offsite_conversion.fb_pixel_search": 10,
-     "offsite_purchase_add_20_s_calls": 8,
-     "add_to_cart": 8,
-     "offsite_conversion.fb_pixel_purchase": 8,
-     "offsite_conversion.fb_pixel_add_to_cart": 8,
-     "post_interaction_gross": 6,
-     "onsite_web_app_purchase": 8,
-     "purchase": 8,
-     "onsite_web_add_to_cart": 8,
-     "post_interaction_net": 6,
-     "post": 3,
-     "web_app_in_store_purchase": 8,
-     "onsite_web_app_add_to_cart": 8,
-     "onsite_web_purchase": 8,
-     "search": 10,
-     "offsite_add_to_cart_add_20_s_calls": 8,
-     "omni_add_to_cart": 8,
-     "post_reaction": 3,
-     "onsite_conversion.post_unlike": 2,
-     "onsite_conversion.post_net_like": 3,
+     "web_in_store_purchase": 4,
+     "omni_search": 7,
+     "omni_purchase": 4,
+     "link_click": 12,
+     "offsite_search_add_meta_leads": 7,
+     "offsite_search_add_20_s_calls": 7,
+     "offsite_conversion.fb_pixel_search": 7,
+     "offsite_purchase_add_20_s_calls": 4,
+     "add_to_cart": 4,
+     "offsite_conversion.fb_pixel_purchase": 4,
+     "offsite_conversion.fb_pixel_add_to_cart": 4,
+     "post_reaction": 2,
+     "offsite_content_view_add_20_s_calls": 22,
+     "landing_page_view": 13,
+     "omni_landing_page_view": 13,
+     "onsite_conversion.post_unlike": 1,
+     "post_engagement": 15,
+     "post_interaction_gross": 3,
+     "onsite_web_app_purchase": 4,
+     "page_engagement": 15,
+     "purchase": 4,
+     "onsite_web_view_content": 22,
+     "onsite_web_add_to_cart": 4,
+     "post_interaction_net": 3,
+     "onsite_web_app_view_content": 22,
+     "view_content": 22,
+     "web_app_in_store_purchase": 4,
+     "onsite_web_app_add_to_cart": 4,
+     "onsite_conversion.post_net_like": 2,
+     "offsite_content_view_add_meta_leads": 22,
+     "onsite_web_purchase": 4,
+     "search": 7,
+     "offsite_add_to_cart_add_20_s_calls": 4,
+     "omni_add_to_cart": 4,
+     "omni_view_content": 22,
+     "offsite_conversion.fb_pixel_view_content": 22,
+     "post": 1,
      "video_view": 9
     },
     "action_values": {
-     "offsite_conversion.fb_pixel_view_content": 26,
-     "omni_view_content": 26,
-     "view_content": 26,
-     "onsite_web_view_content": 26,
-     "onsite_web_app_view_content": 26,
-     "onsite_web_app_purchase": 7,
-     "onsite_web_app_add_to_cart": 8,
-     "onsite_web_add_to_cart": 8,
-     "offsite_conversion.fb_pixel_add_to_cart": 8,
-     "onsite_web_purchase": 7,
-     "add_to_cart": 8,
-     "purchase": 7,
-     "web_app_in_store_purchase": 7,
-     "offsite_conversion.fb_pixel_purchase": 7,
-     "omni_add_to_cart": 8,
-     "omni_purchase": 7,
-     "web_in_store_purchase": 7
+     "onsite_web_app_purchase": 3,
+     "onsite_web_app_add_to_cart": 4,
+     "onsite_web_add_to_cart": 4,
+     "offsite_conversion.fb_pixel_view_content": 22,
+     "offsite_conversion.fb_pixel_add_to_cart": 4,
+     "omni_view_content": 22,
+     "onsite_web_purchase": 3,
+     "add_to_cart": 4,
+     "purchase": 3,
+     "view_content": 22,
+     "web_app_in_store_purchase": 3,
+     "onsite_web_view_content": 22,
+     "onsite_web_app_view_content": 22,
+     "offsite_conversion.fb_pixel_purchase": 3,
+     "omni_add_to_cart": 4,
+     "omni_purchase": 3,
+     "web_in_store_purchase": 3
     },
     "catalog_segment_actions": {},
     "catalog_segment_value": {}
    },
    "samples": [
     {
-     "date_start": "2026-12-03",
+     "date_start": "2026-12-04",
      "product_id": "1000001101, 어묵포트 주전자+모듬어묵 세트",
      "actions": [
       {
        "action_type": "web_in_store_purchase",
-       "value": "6"
-      },
-      {
-       "action_type": "omni_search",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "link_click",
-       "value": "78"
-      },
-      {
-       "action_type": "offsite_search_add_meta_leads",
-       "value": "14"
-      },
-      {
-       "action_type": "offsite_search_add_20_s_calls",
-       "value": "14"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_search",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_purchase_add_20_s_calls",
-       "value": "6"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "133"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "69"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "69"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "79"
-      },
-      {
-       "action_type": "post_interaction_gross",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_purchase",
-       "value": "6"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "79"
-      },
-      {
-       "action_type": "purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "133"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "8"
-      },
-      {
-       "action_type": "post_interaction_net",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "133"
-      },
-      {
-       "action_type": "post",
-       "value": "1"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "web_app_in_store_purchase",
-       "value": "6"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "8"
-      },
-      {
-       "action_type": "offsite_content_view_add_meta_leads",
-       "value": "133"
-      },
-      {
-       "action_type": "onsite_web_purchase",
-       "value": "6"
-      },
-      {
-       "action_type": "search",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_add_to_cart_add_20_s_calls",
-       "value": "8"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      }
-     ],
-     "action_values": [
-      {
-       "action_type": "onsite_web_app_purchase",
-       "value": "396740"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "218890"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "218890"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_purchase",
-       "value": "396740"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "web_app_in_store_purchase",
-       "value": "3967"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "6127750"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "6127750"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "web_in_store_purchase",
-       "value": "396740"
-      }
-     ],
-     "catalog_segment_actions": null,
-     "catalog_segment_value": null
-    },
-    {
-     "date_start": "2026-12-03",
-     "product_id": "1583278135pages_commerce_sell5e5ee837b75e44a25549394, 오징어볼",
-     "actions": [
-      {
-       "action_type": "web_in_store_purchase",
        "value": "1"
       },
       {
@@ -302,221 +88,7 @@
       },
       {
        "action_type": "link_click",
-       "value": "14"
-      },
-      {
-       "action_type": "offsite_search_add_meta_leads",
-       "value": "1"
-      },
-      {
-       "action_type": "offsite_search_add_20_s_calls",
-       "value": "1"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_search",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_purchase_add_20_s_calls",
-       "value": "1"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "32"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "15"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "15"
-      },
-      {
-       "action_type": "post_engagement",
-       "value": "15"
-      },
-      {
-       "action_type": "post_interaction_gross",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "page_engagement",
-       "value": "15"
-      },
-      {
-       "action_type": "purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "32"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "post_interaction_net",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "32"
-      },
-      {
-       "action_type": "post",
-       "value": "1"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "web_app_in_store_purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "offsite_content_view_add_meta_leads",
-       "value": "32"
-      },
-      {
-       "action_type": "onsite_web_purchase",
-       "value": "1"
-      },
-      {
-       "action_type": "search",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_add_to_cart_add_20_s_calls",
-       "value": "2"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      }
-     ],
-     "action_values": [
-      {
-       "action_type": "onsite_web_app_purchase",
-       "value": "46380"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "23190"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "23190"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_purchase",
-       "value": "46380"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "web_app_in_store_purchase",
-       "value": "464"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "1296317"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "1296317"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "web_in_store_purchase",
-       "value": "46380"
-      }
-     ],
-     "catalog_segment_actions": null,
-     "catalog_segment_value": null
-    },
-    {
-     "date_start": "2026-12-03",
-     "product_id": "1000001101, 어묵포트 주전자+모듬어묵 세트",
-     "actions": [
-      {
-       "action_type": "web_in_store_purchase",
-       "value": "3"
-      },
-      {
-       "action_type": "omni_search",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_purchase",
-       "value": "0"
-      },
-      {
-       "action_type": "link_click",
-       "value": "37"
+       "value": "94"
       },
       {
        "action_type": "offsite_search_add_meta_leads",
@@ -532,7 +104,7 @@
       },
       {
        "action_type": "offsite_purchase_add_20_s_calls",
-       "value": "3"
+       "value": "1"
       },
       {
        "action_type": "add_to_cart",
@@ -548,19 +120,19 @@
       },
       {
        "action_type": "post_reaction",
-       "value": "2"
+       "value": "1"
       },
       {
        "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "36"
+       "value": "117"
       },
       {
        "action_type": "landing_page_view",
-       "value": "32"
+       "value": "90"
       },
       {
        "action_type": "omni_landing_page_view",
-       "value": "32"
+       "value": "90"
       },
       {
        "action_type": "onsite_conversion.post_unlike",
@@ -568,19 +140,19 @@
       },
       {
        "action_type": "post_engagement",
-       "value": "39"
+       "value": "95"
       },
       {
        "action_type": "post_interaction_gross",
-       "value": "2"
+       "value": "1"
       },
       {
        "action_type": "onsite_web_app_purchase",
-       "value": "3"
+       "value": "1"
       },
       {
        "action_type": "page_engagement",
-       "value": "39"
+       "value": "95"
       },
       {
        "action_type": "purchase",
@@ -588,19 +160,19 @@
       },
       {
        "action_type": "onsite_web_view_content",
-       "value": "36"
+       "value": "117"
       },
       {
        "action_type": "onsite_web_add_to_cart",
-       "value": "2"
+       "value": "4"
       },
       {
        "action_type": "post_interaction_net",
-       "value": "1"
+       "value": "0"
       },
       {
        "action_type": "onsite_web_app_view_content",
-       "value": "36"
+       "value": "117"
       },
       {
        "action_type": "view_content",
@@ -608,23 +180,23 @@
       },
       {
        "action_type": "web_app_in_store_purchase",
-       "value": "3"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "2"
-      },
-      {
-       "action_type": "onsite_conversion.post_net_like",
        "value": "1"
       },
       {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "4"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "0"
+      },
+      {
        "action_type": "offsite_content_view_add_meta_leads",
-       "value": "36"
+       "value": "117"
       },
       {
        "action_type": "onsite_web_purchase",
-       "value": "3"
+       "value": "1"
       },
       {
        "action_type": "search",
@@ -632,7 +204,7 @@
       },
       {
        "action_type": "offsite_add_to_cart_add_20_s_calls",
-       "value": "2"
+       "value": "4"
       },
       {
        "action_type": "omni_add_to_cart",
@@ -650,15 +222,15 @@
      "action_values": [
       {
        "action_type": "onsite_web_app_purchase",
-       "value": "474010"
+       "value": "60000"
       },
       {
        "action_type": "onsite_web_app_add_to_cart",
-       "value": "99330"
+       "value": "120560"
       },
       {
        "action_type": "onsite_web_add_to_cart",
-       "value": "99330"
+       "value": "120560"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_view_content",
@@ -674,7 +246,7 @@
       },
       {
        "action_type": "onsite_web_purchase",
-       "value": "474010"
+       "value": "60000"
       },
       {
        "action_type": "add_to_cart",
@@ -690,15 +262,15 @@
       },
       {
        "action_type": "web_app_in_store_purchase",
-       "value": "4740"
+       "value": "600"
       },
       {
        "action_type": "onsite_web_view_content",
-       "value": "1620170"
+       "value": "6170310"
       },
       {
        "action_type": "onsite_web_app_view_content",
-       "value": "1620170"
+       "value": "6170310"
       },
       {
        "action_type": "offsite_conversion.fb_pixel_purchase",
@@ -714,17 +286,357 @@
       },
       {
        "action_type": "web_in_store_purchase",
-       "value": "474010"
+       "value": "60000"
+      }
+     ],
+     "catalog_segment_actions": null,
+     "catalog_segment_value": null
+    },
+    {
+     "date_start": "2026-12-04",
+     "product_id": "1583278135pages_commerce_sell5e5ee837b75e44a25549394, 오징어볼",
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "17"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_content_view_add_20_s_calls",
+       "value": "37"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "27"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "27"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "17"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "17"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "37"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "37"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "1"
+      },
+      {
+       "action_type": "offsite_content_view_add_meta_leads",
+       "value": "37"
+      },
+      {
+       "action_type": "offsite_add_to_cart_add_20_s_calls",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      }
+     ],
+     "action_values": [
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "55000"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "55000"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "2017930"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "2017930"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      }
+     ],
+     "catalog_segment_actions": null,
+     "catalog_segment_value": null
+    },
+    {
+     "date_start": "2026-12-04",
+     "product_id": "1000001101, 어묵포트 주전자+모듬어묵 세트",
+     "actions": [
+      {
+       "action_type": "web_in_store_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "omni_search",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_purchase",
+       "value": "0"
+      },
+      {
+       "action_type": "link_click",
+       "value": "65"
+      },
+      {
+       "action_type": "offsite_search_add_meta_leads",
+       "value": "12"
+      },
+      {
+       "action_type": "offsite_search_add_20_s_calls",
+       "value": "12"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_search",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_purchase_add_20_s_calls",
+       "value": "1"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_purchase",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_content_view_add_20_s_calls",
+       "value": "79"
+      },
+      {
+       "action_type": "landing_page_view",
+       "value": "66"
+      },
+      {
+       "action_type": "omni_landing_page_view",
+       "value": "66"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "481"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_app_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "481"
+      },
+      {
+       "action_type": "purchase",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "79"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "6"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "79"
+      },
+      {
+       "action_type": "post",
+       "value": "1"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "web_app_in_store_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "6"
+      },
+      {
+       "action_type": "offsite_content_view_add_meta_leads",
+       "value": "79"
+      },
+      {
+       "action_type": "onsite_web_purchase",
+       "value": "1"
+      },
+      {
+       "action_type": "search",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_add_to_cart_add_20_s_calls",
+       "value": "6"
+      },
+      {
+       "action_type": "video_view",
+       "value": "415"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      }
+     ],
+     "action_values": [
+      {
+       "action_type": "onsite_web_app_purchase",
+       "value": "40000"
+      },
+      {
+       "action_type": "onsite_web_app_add_to_cart",
+       "value": "189980"
+      },
+      {
+       "action_type": "onsite_web_add_to_cart",
+       "value": "189980"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "onsite_web_purchase",
+       "value": "40000"
+      },
+      {
+       "action_type": "add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "purchase",
+       "value": "0"
+      },
+      {
+       "action_type": "view_content",
+       "value": "0"
+      },
+      {
+       "action_type": "web_app_in_store_purchase",
+       "value": "400"
+      },
+      {
+       "action_type": "onsite_web_view_content",
+       "value": "3217660"
+      },
+      {
+       "action_type": "onsite_web_app_view_content",
+       "value": "3217660"
+      },
+      {
+       "action_type": "offsite_conversion.fb_pixel_purchase",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_add_to_cart",
+       "value": "0"
+      },
+      {
+       "action_type": "omni_purchase",
+       "value": "0"
+      },
+      {
+       "action_type": "web_in_store_purchase",
+       "value": "40000"
       }
      ],
      "catalog_segment_actions": null,
      "catalog_segment_value": null
     }
    ],
-   "campaign_level_purchases": 15.0,
-   "account_level_rows": 52,
-   "account_level_purchases": 15.0,
-   "account_level_value": 1104530
+   "campaign_level_purchases": 4.0,
+   "account_level_rows": 47,
+   "account_level_purchases": 4.0,
+   "account_level_value": 133980
   }
  }
 }
