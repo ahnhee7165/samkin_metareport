@@ -1,61 +1,61 @@
 {
- "since": "2026-12-15",
- "until": "2026-12-21",
+ "since": "2026-12-16",
+ "until": "2026-12-22",
  "accounts": {
   "1553717018693747": {
    "name": "삼진어묵 온라인팀",
    "type": "own",
-   "rows": 44,
+   "rows": 28,
    "campaign_level": {
     "actions": {
-     "omni_search": 5,
-     "offsite_search_add_meta_leads": 5,
-     "offsite_search_add_20_s_calls": 5,
-     "offsite_conversion.fb_pixel_search": 5,
-     "search": 5,
-     "link_click": 5,
-     "offsite_content_view_add_20_s_calls": 11,
-     "landing_page_view": 12,
-     "omni_landing_page_view": 12,
-     "post_engagement": 5,
-     "page_engagement": 5,
-     "onsite_web_view_content": 11,
-     "onsite_web_app_view_content": 11,
-     "view_content": 11,
-     "offsite_content_view_add_meta_leads": 11,
-     "omni_view_content": 11,
-     "offsite_conversion.fb_pixel_view_content": 11,
-     "add_to_cart": 2,
-     "offsite_conversion.fb_pixel_add_to_cart": 2,
-     "onsite_web_add_to_cart": 2,
-     "onsite_web_app_add_to_cart": 2,
-     "offsite_add_to_cart_add_20_s_calls": 2,
-     "omni_add_to_cart": 2,
+     "omni_search": 4,
+     "offsite_search_add_meta_leads": 4,
+     "offsite_search_add_20_s_calls": 4,
+     "offsite_conversion.fb_pixel_search": 4,
+     "search": 4,
+     "landing_page_view": 6,
+     "omni_landing_page_view": 6,
+     "offsite_content_view_add_20_s_calls": 7,
+     "onsite_web_view_content": 7,
+     "onsite_web_app_view_content": 7,
+     "view_content": 7,
+     "offsite_content_view_add_meta_leads": 7,
+     "omni_view_content": 7,
+     "offsite_conversion.fb_pixel_view_content": 7,
      "web_in_store_purchase": 1,
      "omni_purchase": 1,
+     "link_click": 2,
      "offsite_purchase_add_20_s_calls": 1,
+     "add_to_cart": 1,
      "offsite_conversion.fb_pixel_purchase": 1,
+     "offsite_conversion.fb_pixel_add_to_cart": 1,
+     "post_engagement": 2,
      "onsite_web_app_purchase": 1,
+     "page_engagement": 2,
      "purchase": 1,
+     "onsite_web_add_to_cart": 1,
      "web_app_in_store_purchase": 1,
-     "onsite_web_purchase": 1
+     "onsite_web_app_add_to_cart": 1,
+     "onsite_web_purchase": 1,
+     "offsite_add_to_cart_add_20_s_calls": 1,
+     "omni_add_to_cart": 1
     },
     "action_values": {
-     "offsite_conversion.fb_pixel_view_content": 11,
-     "omni_view_content": 11,
-     "view_content": 11,
-     "onsite_web_view_content": 11,
-     "onsite_web_app_view_content": 11,
-     "onsite_web_app_add_to_cart": 2,
-     "onsite_web_add_to_cart": 2,
-     "offsite_conversion.fb_pixel_add_to_cart": 2,
-     "add_to_cart": 2,
-     "omni_add_to_cart": 2,
+     "offsite_conversion.fb_pixel_view_content": 7,
+     "omni_view_content": 7,
+     "view_content": 7,
+     "onsite_web_view_content": 7,
+     "onsite_web_app_view_content": 7,
      "onsite_web_app_purchase": 1,
+     "onsite_web_app_add_to_cart": 1,
+     "onsite_web_add_to_cart": 1,
+     "offsite_conversion.fb_pixel_add_to_cart": 1,
      "onsite_web_purchase": 1,
+     "add_to_cart": 1,
      "purchase": 1,
      "web_app_in_store_purchase": 1,
      "offsite_conversion.fb_pixel_purchase": 1,
+     "omni_add_to_cart": 1,
      "omni_purchase": 1,
      "web_in_store_purchase": 1
     },
@@ -63,116 +63,6 @@
     "catalog_segment_value": {}
    },
    "samples": [
-    {
-     "date_start": "2026-12-15",
-     "product_id": "2Xhv2hcOINs, 알찬모듬어묵",
-     "actions": [
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_content_view_add_20_s_calls",
-       "value": "10"
-      },
-      {
-       "action_type": "landing_page_view",
-       "value": "4"
-      },
-      {
-       "action_type": "omni_landing_page_view",
-       "value": "4"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "10"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "10"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "1"
-      },
-      {
-       "action_type": "offsite_content_view_add_meta_leads",
-       "value": "10"
-      },
-      {
-       "action_type": "offsite_add_to_cart_add_20_s_calls",
-       "value": "1"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      }
-     ],
-     "action_values": [
-      {
-       "action_type": "onsite_web_app_add_to_cart",
-       "value": "62280"
-      },
-      {
-       "action_type": "onsite_web_add_to_cart",
-       "value": "62280"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "offsite_conversion.fb_pixel_add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "omni_view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "add_to_cart",
-       "value": "0"
-      },
-      {
-       "action_type": "view_content",
-       "value": "0"
-      },
-      {
-       "action_type": "onsite_web_view_content",
-       "value": "556360"
-      },
-      {
-       "action_type": "onsite_web_app_view_content",
-       "value": "556360"
-      },
-      {
-       "action_type": "omni_add_to_cart",
-       "value": "0"
-      }
-     ],
-     "catalog_segment_actions": null,
-     "catalog_segment_value": null
-    },
     {
      "date_start": "2026-12-16",
      "product_id": "af2qKGxiTRN, 신선한 야채사각",
@@ -377,7 +267,7 @@
     }
    ],
    "campaign_level_purchases": 1.0,
-   "account_level_rows": 43,
+   "account_level_rows": 28,
    "account_level_purchases": 1.0,
    "account_level_value": 48390
   }
