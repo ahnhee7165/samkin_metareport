@@ -1,44 +1,39 @@
 {
- "since": "2026-12-17",
- "until": "2026-12-23",
+ "since": "2026-12-18",
+ "until": "2026-12-24",
  "accounts": {
   "1553717018693747": {
    "name": "삼진어묵 온라인팀",
    "type": "own",
-   "rows": 14,
+   "rows": 1,
    "campaign_level": {
     "actions": {
-     "offsite_content_view_add_20_s_calls": 5,
-     "onsite_web_view_content": 5,
-     "onsite_web_app_view_content": 5,
-     "view_content": 5,
-     "offsite_content_view_add_meta_leads": 5,
-     "omni_view_content": 5,
-     "offsite_conversion.fb_pixel_view_content": 5,
-     "landing_page_view": 4,
-     "omni_landing_page_view": 4,
-     "link_click": 1,
-     "post_engagement": 1,
-     "page_engagement": 1,
      "omni_search": 1,
      "offsite_search_add_meta_leads": 1,
      "offsite_search_add_20_s_calls": 1,
      "offsite_conversion.fb_pixel_search": 1,
-     "search": 1
+     "offsite_content_view_add_20_s_calls": 1,
+     "onsite_web_view_content": 1,
+     "onsite_web_app_view_content": 1,
+     "view_content": 1,
+     "offsite_content_view_add_meta_leads": 1,
+     "search": 1,
+     "omni_view_content": 1,
+     "offsite_conversion.fb_pixel_view_content": 1
     },
     "action_values": {
-     "offsite_conversion.fb_pixel_view_content": 5,
-     "omni_view_content": 5,
-     "view_content": 5,
-     "onsite_web_view_content": 5,
-     "onsite_web_app_view_content": 5
+     "offsite_conversion.fb_pixel_view_content": 1,
+     "omni_view_content": 1,
+     "view_content": 1,
+     "onsite_web_view_content": 1,
+     "onsite_web_app_view_content": 1
     },
     "catalog_segment_actions": {},
     "catalog_segment_value": {}
    },
    "samples": [],
    "campaign_level_purchases": 0.0,
-   "account_level_rows": 14,
+   "account_level_rows": 1,
    "account_level_purchases": 0.0,
    "account_level_value": 0
   }
